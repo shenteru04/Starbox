@@ -1,0 +1,130 @@
+/* General Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f7fc;
+  color: #333;
+  margin: 0;
+  overflow-x: hidden;
+}
+header {
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px;
+  background-color: #15682e;
+  color: #fff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+  padding: 0;
+}
+
+/* Sidebar */
+.sidebar {
+  position: fixed;
+  width: 220px;
+  height: 100%;
+  background-color: #15682e;
+  padding: 20px 0;
+  transition: transform 0.3s ease;
+  overflow-y: auto;
+}
+
+.sidebar.hidden {
+  transform: translateX(-100%); /* Move sidebar off-screen */
+}
+
+.content {
+  margin-left: 220px;
+  padding: 20px;
+  transition: margin-left 0.3s;
+}
+
+.content.full-width {
+  margin-left: 0;
+  width: 100%;
+}
+
+.profile-section {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #fff;
+}
+
+.profile-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  padding: 10px 20px;
+}
+
+.sidebar ul li a {
+  text-decoration: none;
+  color: #fff;
+  display: block;
+  padding: 5px 0;
+  border-radius: 5px;
+}
+
+.sidebar ul li a:hover,
+.sidebar ul li a.active {
+  background-color: #f39c12;
+}
+/* Add your CSS here to style the dashboard */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: rgb(190, 190, 190);
+}
+
+table,
+th,
+td {
+  border: 1px solid black;
+}
+
+th,
+td {
+  padding: 10px;
+  text-align: left;
+}
+
+.search-container {
+  margin-bottom: 20px;
+}
+
+.dashboard-results {
+  margin-top: 20px;
+}
+footer {
+  left: 0;
+  width: 98%;
+  background-color: #15682e;
+  color: #fff;
+  padding: 10px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  position: fixed;
+  bottom: 0;
+}

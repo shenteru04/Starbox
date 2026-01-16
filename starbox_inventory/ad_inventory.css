@@ -1,0 +1,282 @@
+/* General Page Styling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 2%;
+  padding: 0;
+}
+/* Header */
+.header {
+  text-align: center;
+  justify-content: space-between;
+  align-items: center;
+  padding: 7px;
+  background-color: #15682e;
+  color: #fff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+}
+
+.container {
+  text-align: left;
+  display: contents;
+  max-width: 1000px;
+  margin: auto;
+  padding: 0;
+  flex: 1;
+}
+.profile-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+.title-container {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* Adjust spacing between image and text */
+}
+
+.title-logo {
+  width: 70px; /* Set width for the logo */
+  height: 70px; /* Maintain aspect ratio */
+}
+
+h1,
+h2,
+h3 {
+  color: #f4f4f4;
+}
+/* Navbar container styling */
+.navbar {
+  list-style: none;
+  display: flex;
+  background-color: #66c36f; /* Navbar background color */
+  padding: 10px 20px;
+  margin: 0;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  width: 9%;
+}
+.navbar ul li {
+  margin-right: 15px;
+  width: 25%;
+}
+
+/* Navbar links styling */
+.navbar a {
+  text-decoration: none;
+  color: #ffffff; /* Text color */
+  font-size: 16px;
+  font-weight: bold;
+  padding: 8px 15px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Hover effect on links */
+.navbar a:hover {
+  background-color: #1e2a36; /* Darker background on hover */
+  color: #d1d1d1; /* Slightly lighter text color on hover */
+}
+
+/* Form Container */
+.add-item {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+form {
+  display: grid;
+  gap: 15px;
+}
+
+.form-control {
+  display: block;
+  width: 50%;
+  padding: 10px;
+  font-size: 1rem;
+  color: #495057;
+  background-color: #fff;
+  border: 3px solid #ced4da;
+  border-radius: 0.25rem;
+  transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.form-control:focus {
+  border-color: #2c3b4d;
+  outline: none;
+  box-shadow: 0 0 5px rgba(44, 59, 77, 0.2);
+}
+.custom-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+  background-color: #1153ed;
+}
+
+.custom-btn:hover {
+  background-color: #1e2a36; /* Match the hover color */
+}
+
+/* Select Dropdown */
+select.form-control {
+  appearance: none;
+  background-image: url("logo.starbox.jpg");
+  background-repeat: no-repeat;
+  background-position: right 0.75rem center;
+  background-size: 16px;
+}
+
+/* Input Styling */
+input[type="text"],
+input[type="number"],
+input[type="date"] {
+  width: 47%;
+  padding: 10px;
+  font-size: 16px;
+  border: 3px solid #ccc;
+  border-radius: 5px;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+input[type="date"]:focus {
+  border-color: #2c3b4d;
+  outline: none;
+  box-shadow: 0 0 5px rgba(44, 59, 77, 0.2);
+}
+.form-select {
+  display: block;
+  width: 49%;
+  padding: 10px;
+  font-size: 16px;
+  border: 3px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Buttons */
+button {
+  padding: 12px;
+  background-color: #15ca21db;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #1e2a36;
+}
+
+/* Inventory Table */
+.inventory {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+table,
+th,
+td {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+th {
+  background-color: #2c3b4d;
+  color: white;
+  text-align: left;
+}
+
+td {
+  color: #2c3b4d;
+}
+
+/* Button Alignment */
+button[type="submit"] {
+  width: 200px;
+}
+
+button.btn-secondary {
+  margin-left: 10px;
+  background-color: #10cbd4;
+  color: black;
+}
+
+/* Additional Styling for Form and Inputs */
+input[type="text"]::placeholder,
+input[type="number"]::placeholder,
+input[type="date"]::placeholder {
+  color: #999;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  appearance: none;
+  margin: 0;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1px;
+  background-color: #15682e;
+  color: white;
+  box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  bottom: 0;
+}
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgb(0, 0, 0);
+  background-color: rgba(0, 0, 0, 0.4);
+  padding-top: 60px;
+}
+
+.modal-content {
+  background-color: #fefefe;
+  margin: 5% auto;
+  padding: 20px;
+  border: 1px solid #888;
+  width: 80%;
+}
+
+.close {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}

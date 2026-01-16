@@ -1,0 +1,69 @@
+body,
+html {
+  height: 100%;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.hero-section {
+  background-image: url("starboxcoffe.logo.jpg");
+  height: 100vh;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: #15682e;
+  color: rgb(74, 218, 187);
+}
+.blur-container {
+  padding: 20px;
+  background-color: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(1px);
+  border-radius: 15px;
+  text-align: center;
+  width: fit-content;
+  margin: 0 auto;
+}
+
+.blur-container h1 p {
+  font-family: "Roboto", sans-serif;
+  color: #333;
+}
+
+.btn-home {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.btn-home:hover {
+  background-color: #0056b3;
+}
+
+h1,
+p {
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+/*
+.btn-home {
+  text-decoration: none;
+  background-color: #ffffff;
+  border: none;
+  padding: 12px 25px;
+  color: #15682e;
+  font-size: 18px;
+  border-radius: 8px;
+  text-transform: uppercase;
+  transition: background-color 0.3s ease;
+}
+.btn-home:hover {
+  background-color: #0f4d21;
+  color: #ffffff;
+}
